@@ -1,0 +1,19 @@
+# Normaliza arquivos de texto
+* text=auto
+
+# Scripts Windows devem usar CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Documentação
+*.md text eol=lf
+*.txt text eol=lf
+
+# Código-fonte e headers
+*.cpp text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+
+# Binários da FreeGLUT
+*.a binary
+*.dll binary

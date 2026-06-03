@@ -1,0 +1,27 @@
+# Arquivos gerados por compilação C/C++
+*.exe
+*.o
+*.obj
+*.res
+*.manifest
+
+# Arquivos temporários/gerados pelo Dev-C++
+*.layout
+*.win
+Makefile.win
+*.depend
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Rascunhos locais
+rascunho
+
+# Pasta original baixada/extrada da FreeGLUT
+# A versão organizada que deve ir para o repositório está em vendor/freeglut-mingw
+freeglut-mingw-master/
+
+# Garante que a biblioteca local versionada seja mantida
+!vendor/freeglut-mingw/**
